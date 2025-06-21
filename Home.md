@@ -8,7 +8,10 @@ Welcome to the OpenSpeedy wiki!
 <img width="30%" src="https://github.com/user-attachments/assets/2d1c8cf6-d6f4-420e-9800-18d3def83651">
 
 ## 2. 进程搜索
-可以通过搜索
+可以通过搜索进程名称，快速找到游戏进程
+
+<img width="30%" src="https://github.com/user-attachments/assets/d730c389-2a35-469e-9333-d3c759fc0ac2">
+
 
 ## 2. 快捷键
 目前OpenSpeedy支持设置5个常用速度档位，并且可以使用快捷键来快速切换，极大地提高了变速的灵活性

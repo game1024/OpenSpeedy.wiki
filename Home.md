@@ -7,7 +7,28 @@ Welcome to the OpenSpeedy wiki!
 
 <img width="30%" src="https://github.com/user-attachments/assets/2d1c8cf6-d6f4-420e-9800-18d3def83651">
 
+## 2. 进程搜索
+可以通过搜索
+
 ## 2. 快捷键
 目前OpenSpeedy支持设置5个常用速度档位，并且可以使用快捷键来快速切换，极大地提高了变速的灵活性
 
-![OpenSpeedy_sLQWpcPLFR](https://github.com/user-attachments/assets/3b2082ee-1d34-450e-a679-1ab7479210ba)
+<img width="20%" src="https://github.com/user-attachments/assets/3b2082ee-1d34-450e-a679-1ab7479210ba">
+
+# FAQ
+## 1. 加速不生效
+如果发现勾选了进程后，进程依然没有生效
+
+1. 可以先检查一下注入器的状态
+2. 如果有注入器是异常退出的状态，再检查目录下bridge32.exe bridge64.exe程序是否存在（可能被杀毒软件杀掉）
+3. 如果被杀毒软件杀掉，将bridge32.exe bridge64.exe加入杀软的白名单即可
+
+<img width="30%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
+
+## 2. 杀毒软件报毒
+目前OpenSpeedy暂时没有数字签名，同时由于使用到了CreateRemoteThread + LoadLibrary函数，这些函数在很多木马程序中经常使用，所以很容易被误报识别成病毒。将OpenSpeedy.exe bridge32.exe bridge64.exe加入杀毒软件白名单就行，不过请注意确保自己是从官方渠道获取的OpenSpeedy
+
+> 好消息：近日已经开始申请signpath的开源签名资格了，如果审批通过，后续误报情况应该会大量减少
+
+## 3. 网盘加速不生效
+OpenSpeedy不承诺对任何在线软件或者在线游戏变速的有效性，同时也并不支持这种行为。由于对在线软件的变速涉及到法律且容易导致开源项目违规下架，所以我不提供任何现在软件相关feature的支持

@@ -17,3 +17,22 @@ vcpkg install qt5-winextras:x86-windows-static
 
 ## 2. QtCreator构建套件配置
 
+1. 添加Qt版本
+
+<img width="60%" src="https://github.com/user-attachments/assets/b7950c95-4e29-4898-8698-bfa9fda60f8a">
+
+
+2. 选择安装好的Qt5静态库的qmake：x86的Qt5静态库 & x64的Qt5静态库
+
+<img width="60%" src="https://github.com/user-attachments/assets/e1717f1c-a366-4e9a-9038-7c1016f1ca6f">
+
+<img width="60%" src="https://github.com/user-attachments/assets/e3d98b24-865a-4f39-a114-32dfacbb3349">
+
+
+3. 设置MSVC编译器：x86的MSVC编译器 & x64的MSVC编译器
+
+![image](https://github.com/user-attachments/assets/d6b76a8f-d7ad-4369-8b98-ec1ba5572133)
+
+
+![image](https://github.com/user-attachments/assets/ae2b0cd3-4e7a-4bdd-902f-f27e6022d300)
+

@@ -33,6 +33,6 @@ vcpkg install qt5-winextras:x86-windows-static
 
 ![image](https://github.com/user-attachments/assets/d6b76a8f-d7ad-4369-8b98-ec1ba5572133)
 
+![image](https://github.com/user-attachments/assets/575afdf6-3380-4a91-bfbf-537f3c256c89)
 
-![image](https://github.com/user-attachments/assets/ae2b0cd3-4e7a-4bdd-902f-f27e6022d300)
 

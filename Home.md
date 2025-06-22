@@ -5,12 +5,12 @@ Welcome to the OpenSpeedy wiki!
 ## 1. 游戏加速
 找到想要加速的游戏进程，勾选加速，将滑杆拖动到自己需要的速度倍率
 
-<img width="30%" src="https://github.com/user-attachments/assets/2d1c8cf6-d6f4-420e-9800-18d3def83651">
+<img width="50%" src="https://github.com/user-attachments/assets/2d1c8cf6-d6f4-420e-9800-18d3def83651">
 
 ## 2. 进程搜索
 可以通过搜索进程名称，快速找到游戏进程
 
-<img width="30%" src="https://github.com/user-attachments/assets/d730c389-2a35-469e-9333-d3c759fc0ac2">
+<img width="50%" src="https://github.com/user-attachments/assets/d730c389-2a35-469e-9333-d3c759fc0ac2">
 
 
 ## 2. 快捷键
@@ -26,7 +26,7 @@ Welcome to the OpenSpeedy wiki!
 2. 如果有注入器是异常退出的状态，再检查目录下bridge32.exe bridge64.exe程序是否存在（可能被杀毒软件杀掉）
 3. 如果被杀毒软件杀掉，将bridge32.exe bridge64.exe加入杀软的白名单即可
 
-<img width="30%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
+<img width="50%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
 
 ## 2. 杀毒软件报毒
 目前OpenSpeedy暂时没有数字签名，同时由于使用到了CreateRemoteThread + LoadLibrary函数，这些函数在很多木马程序中经常使用，所以很容易被误报识别成病毒。将OpenSpeedy.exe bridge32.exe bridge64.exe加入杀毒软件白名单就行，不过请注意确保自己是从官方渠道获取的OpenSpeedy

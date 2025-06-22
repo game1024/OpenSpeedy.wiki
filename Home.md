@@ -13,10 +13,20 @@ Welcome to the OpenSpeedy wiki!
 <img width="50%" src="https://github.com/user-attachments/assets/d730c389-2a35-469e-9333-d3c759fc0ac2">
 
 
-## 2. 快捷键
+## 3. 快捷键
 目前OpenSpeedy支持设置5个常用速度档位，并且可以使用快捷键来快速切换，极大地提高了变速的灵活性
 
 <img width="20%" src="https://github.com/user-attachments/assets/3b2082ee-1d34-450e-a679-1ab7479210ba">
+
+## 4. 多语言支持
+目前支持
+- 中文（简体）
+- 中文（繁體）
+- English
+<img width="50%" src="https://github.com/user-attachments/assets/ae315111-f1d5-4be7-ad86-16601471eb1c">
+
+
+
 
 # FAQ
 ## 1. 加速不生效

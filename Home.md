@@ -29,7 +29,7 @@ Welcome to the OpenSpeedy wiki!
 
 
 # FAQ
-## 1. 加速不生效
+## 1. 加速不生效 🔥
 如果发现勾选了进程后，加速依然没有生效
 
 ### 1️⃣ 注入器异常
@@ -46,7 +46,7 @@ Welcome to the OpenSpeedy wiki!
 
 <img width="50%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
 
-## 2. 杀毒软件报毒
+## 2. 杀毒软件报毒 ⚠️
 目前OpenSpeedy暂时没有数字签名，同时由于使用到了CreateRemoteThread + LoadLibrary函数，这些函数在很多木马程序中经常使用，所以很容易被误报识别成病毒。将OpenSpeedy.exe bridge32.exe bridge64.exe加入杀毒软件白名单就行，不过请注意确保自己是从官方渠道获取的OpenSpeedy
 
 <img width="50%" src="https://github.com/user-attachments/assets/3fc5f3db-0cb3-4cca-aa51-4fe13629d28a">
@@ -54,8 +54,15 @@ Welcome to the OpenSpeedy wiki!
 
 > 好消息：近日已经开始申请signpath的开源签名资格了，如果审批通过，后续误报情况应该会大量减少
 
-## 3. 网盘无法加速
-OpenSpeedy不承诺对任何在线软件或者在线游戏变速的有效性，也并不支持这种作弊行为。同时，由于对在线软件的变速涉及到法律且容易导致开源项目违规下架，所以我不提供任何在线软件相关feature的支持
+## 3. 不支持的游戏名单 ☹️
 
-## 4. 微信小程序无法加速
-目前微信小程序有自己的反作弊注入机制，导致速度补丁无法正常注入。由于作者对反作弊领域的知识并不了解，所以暂时无法提供对应的支持。如果有微信小程序的加速需求可以考虑使用Cheat Engine来变速
+### 1️⃣在线软件 & 在线游戏
+- xx网盘
+
+OpenSpeedy不承诺对任何在线软件或者在线游戏变速的有效性，也并不支持不鼓励这种作弊行为。同时，由于对在线软件的变速涉及到法律且容易导致开源项目违规下架，所以我不提供任何在线软件相关feature的支持
+
+### 2️⃣反作弊
+- 微信小程序
+
+部分游戏有自己的反作弊注入机制，导致速度补丁无法正常注入。由于作者对反作弊领域的知识并不了解，所以暂时无法提供对应的支持。如果有对应的需求请寻找其他工具
+

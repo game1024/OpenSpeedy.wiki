@@ -49,6 +49,9 @@ Welcome to the OpenSpeedy wiki!
 ## 2. 杀毒软件报毒
 目前OpenSpeedy暂时没有数字签名，同时由于使用到了CreateRemoteThread + LoadLibrary函数，这些函数在很多木马程序中经常使用，所以很容易被误报识别成病毒。将OpenSpeedy.exe bridge32.exe bridge64.exe加入杀毒软件白名单就行，不过请注意确保自己是从官方渠道获取的OpenSpeedy
 
+<img width="50%" src="https://github.com/user-attachments/assets/3fc5f3db-0cb3-4cca-aa51-4fe13629d28a">
+
+
 > 好消息：近日已经开始申请signpath的开源签名资格了，如果审批通过，后续误报情况应该会大量减少
 
 ## 3. 网盘无法加速

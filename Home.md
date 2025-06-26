@@ -26,8 +26,6 @@ Welcome to the OpenSpeedy wiki!
 <img width="50%" src="https://github.com/user-attachments/assets/ae315111-f1d5-4be7-ad86-16601471eb1c">
 
 
-
-
 # FAQ
 ## 1. 加速不生效 🔥
 如果发现勾选了进程后，加速依然没有生效
@@ -42,9 +40,11 @@ Welcome to the OpenSpeedy wiki!
 2. 检查N卡驱动面板里的“垂直同步” 选项，如果有请关闭掉
 
 ### 3️⃣ 游戏是管理员权限进程
-少部分游戏是以管理员权限运行的，如下图带一个小的盾牌，或者运行时会提示用户账户控制权限
+少部分游戏是以管理员权限运行的，如图带一个小的盾牌，或者运行时会提示用户账户控制权限
 
 ![image](https://github.com/user-attachments/assets/e0577cd2-c053-45ab-9ace-0caccee2d006)
+<img width="30%" src="https://github.com/user-attachments/assets/7a334c7b-ebc2-4ed4-9ddb-ca5c34d7a465">
+
 
 这种情况需要同样以管理员权限运行OpenSpeedy，方法是右键->以管理员身份运行
 

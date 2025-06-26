@@ -40,13 +40,13 @@ Welcome to the OpenSpeedy wiki!
 2. 检查N卡驱动面板里的“垂直同步” 选项，如果有请关闭掉
 
 ### 3️⃣ 游戏是管理员权限进程
-少部分游戏是以管理员权限运行的，如图带一个小的盾牌，或者运行时会提示用户账户控制权限
+少部分游戏是以管理员权限运行的，如图带一个小的盾牌
+![image](https://github.com/user-attachments/assets/f2c583a5-c4e0-4f79-8f82-b3bc85a45ea7)
+，或者运行时会提示用户账户控制权限, 
 
-![image](https://github.com/user-attachments/assets/e0577cd2-c053-45ab-9ace-0caccee2d006)
 <img width="30%" src="https://github.com/user-attachments/assets/7a334c7b-ebc2-4ed4-9ddb-ca5c34d7a465">
 
-
-这种情况需要同样以管理员权限运行OpenSpeedy，方法是右键->以管理员身份运行
+此时，需要同样以管理员权限运行OpenSpeedy，方法是右键->以管理员身份运行
 
 <img width="20%" src="https://github.com/user-attachments/assets/db054ff2-89a6-48bc-b9e4-1bbf9bcf7a77">
 

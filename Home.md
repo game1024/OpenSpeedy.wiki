@@ -41,7 +41,18 @@ Welcome to the OpenSpeedy wiki!
 1. 检查游戏是不是有垂直同步设置，如果有请关闭掉，该设置会锁定帧率影响变速
 2. 检查N卡驱动面板里的“垂直同步” 选项，如果有请关闭掉
 
-### 3️⃣ 游戏本身有反作弊机制
+### 3️⃣ 游戏是管理员权限进程
+少部分游戏是以管理员权限运行的，如下图带一个小的盾牌，或者运行时会提示用户账户控制权限
+
+![image](https://github.com/user-attachments/assets/e0577cd2-c053-45ab-9ace-0caccee2d006)
+
+这种情况需要同样以管理员权限运行OpenSpeedy，方法是右键->以管理员身份运行
+
+<img width="20%" src="https://github.com/user-attachments/assets/db054ff2-89a6-48bc-b9e4-1bbf9bcf7a77">
+
+
+
+### 4️⃣ 游戏本身有反作弊机制
 如果以上步骤都检查没问题，还是无法加速，说明游戏有反作弊机制，阻止了OpenSpeedy注入，目前无解请寻找其他变速器
 
 <img width="50%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">

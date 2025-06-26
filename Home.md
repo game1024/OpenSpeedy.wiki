@@ -35,6 +35,8 @@ Welcome to the OpenSpeedy wiki!
 2. 如果有注入器是异常退出的状态，再检查目录下bridge32.exe bridge64.exe程序是否存在（可能被杀毒软件杀掉）
 3. 如果被杀毒软件杀掉，将bridge32.exe bridge64.exe加入杀软的白名单即可
 
+<img width="50%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
+
 ### 2️⃣ 关闭垂直同步
 1. 检查游戏是不是有垂直同步设置，如果有请关闭掉，该设置会锁定帧率影响变速
 2. 检查N卡驱动面板里的“垂直同步” 选项，如果有请关闭掉
@@ -55,7 +57,6 @@ Welcome to the OpenSpeedy wiki!
 ### 4️⃣ 游戏本身有反作弊机制
 如果以上步骤都检查没问题，还是无法加速，说明游戏有反作弊机制，阻止了OpenSpeedy注入，目前无解请寻找其他变速器
 
-<img width="50%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
 
 ## 2. 杀毒软件报毒 ⚠️
 目前OpenSpeedy暂时没有数字签名，同时由于使用到了CreateRemoteThread + LoadLibrary函数，这些函数在很多木马程序中经常使用，所以很容易被误报识别成病毒。将OpenSpeedy.exe bridge32.exe bridge64.exe加入杀毒软件白名单就行，不过请注意确保自己是从官方渠道获取的OpenSpeedy

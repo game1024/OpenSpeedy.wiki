@@ -40,7 +40,9 @@ Welcome to the OpenSpeedy wiki!
 ### 2️⃣ 关闭垂直同步
 1. 检查游戏是不是有垂直同步设置，如果有请关闭掉，该设置会锁定帧率影响变速
 2. 检查N卡驱动面板里的“垂直同步” 选项，如果有请关闭掉
-<img width="50%" src="https://github.com/user-attachments/assets/ab16d971-b9c6-4484-8307-4041f1436c1c">
+<img width="38%" src="https://github.com/user-attachments/assets/ab16d971-b9c6-4484-8307-4041f1436c1c">
+
+<img width="40%" src="https://github.com/user-attachments/assets/9f452624-bb10-4769-b86c-b982eab4b2ff">
 
 ### 3️⃣ 游戏是管理员权限进程
 少部分游戏是以管理员权限运行的，如图带一个小的盾牌，或者运行时会提示用户账户控制权限,

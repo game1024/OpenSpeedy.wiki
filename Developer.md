@@ -36,3 +36,13 @@ vcpkg install qt5-winextras:x86-windows-static
 ![image](https://github.com/user-attachments/assets/575afdf6-3380-4a91-bfbf-537f3c256c89)
 
 
+# FAQ
+- 安装qt5-winextra库的时候报错，如下图，原因是因为没有安装MFC和ATL库
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />
+
+解决方法：通过Visual Studio安装器安装MFC和ATL即可, 打开VS安装器，点击修改，弹出安装界面，勾选适用于最新xxx的MFC、ATL
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/d186a1e0-6151-4856-9d06-c961b96a986a" />
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
+
+

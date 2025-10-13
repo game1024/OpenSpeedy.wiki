@@ -1,8 +1,20 @@
-# 编译环境
-OpenSpeedy 依赖于Qt5静态库编译，推荐使用vcpkg来安装Qt5的静态库
+# 编译说明
+## 构建工具
+- Qt6 IDE 开源社区版（注意这里只是IDE，不是依赖库）
+- MSVC编译器（不要用MinGW）
+- vcpkg（包依赖管理）
+
+> 特别说明一下，为什么我没有选择Qt6作为依赖库，原因是OpenSpeedy需要编译出x86和x64的速度补丁，而恰好Qt6是不支持x86架构的，所以只能选择Qt5作为依赖库来编译整个项目了
+
+
+## 依赖库
+- Qt5 x86和x64 静态库
+- Qt5 winextras 模块
+
+# 编译环境搭建
+OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg来下载安装Qt5的静态库
 
 ## 1. 安装依赖库
-
 ``` cmd
 rem 安装32bit的qt5静态库
 vcpkg install qt5:x86-windows-static
@@ -37,7 +49,7 @@ vcpkg install qt5-winextras:x86-windows-static
 
 
 # FAQ
-- 安装qt5-winextra库的时候报错，如下图，原因是因为没有安装MFC和ATL库
+- 安装qt5-winextras库的时候报错，如下图，原因是因为没有安装MFC和ATL库
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />
 
 解决方法：通过Visual Studio安装器安装MFC和ATL即可, 打开VS安装器，点击修改，弹出安装界面，勾选适用于最新xxx的MFC、ATL

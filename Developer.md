@@ -41,12 +41,13 @@ vcpkg install qt5-winextras:x86-windows-static
 <img width="60%" src="https://github.com/user-attachments/assets/e3d98b24-865a-4f39-a114-32dfacbb3349">
 
 
-3. 设置MSVC编译器：x86的MSVC编译器 & x64的MSVC编译器
+3. 设置构建套件
 
-![image](https://github.com/user-attachments/assets/d6b76a8f-d7ad-4369-8b98-ec1ba5572133)
+注意x86的编译器需要和x86的Qt静态库匹配，x64的编译器需要和x64的Qt静态库匹配
 
-![image](https://github.com/user-attachments/assets/575afdf6-3380-4a91-bfbf-537f3c256c89)
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/0a2f967b-2957-4ab4-8602-015c64d98e9d" />
 
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/d3dc30b0-7ce4-4961-b0b4-98046c126353" />
 
 # 🔍FAQ
 - 安装qt5-winextras库的时候报错

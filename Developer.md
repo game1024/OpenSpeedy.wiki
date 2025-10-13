@@ -1,5 +1,5 @@
 # 编译说明
-## 构建工具
+## 🔨构建工具
 - Qt6 IDE 开源社区版（注意这里只是IDE，不是依赖库）
 - MSVC编译器（不要用MinGW）
 - vcpkg（包依赖管理）
@@ -11,7 +11,7 @@
 - Qt5 x86和x64 静态库
 - Qt5 winextras 模块
 
-# 编译环境搭建
+# 📕编译环境搭建
 OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg来下载安装Qt5的静态库
 
 ## 1. 安装依赖库
@@ -48,7 +48,7 @@ vcpkg install qt5-winextras:x86-windows-static
 ![image](https://github.com/user-attachments/assets/575afdf6-3380-4a91-bfbf-537f3c256c89)
 
 
-# FAQ
+# 🔍FAQ
 - 安装qt5-winextras库的时候报错
 如下图，原因是因为没有安装MFC和ATL库
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />

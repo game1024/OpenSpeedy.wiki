@@ -27,10 +27,10 @@ vcpkg install qt5-winextras:x64-windows-static
 vcpkg install qt5-winextras:x86-windows-static
 ```
 
-## 2. QtCreator构建套件配置
+## 2. 配置QtCreator构建套件
+安装好Qt5的静态库后，需要在IDE中配置，方能在编译的时候告诉编译工具使用对应的Qt5静态库版本，操作步骤如下
 
 1. 添加Qt版本
-
 <img width="60%" src="https://github.com/user-attachments/assets/b7950c95-4e29-4898-8698-bfa9fda60f8a">
 
 

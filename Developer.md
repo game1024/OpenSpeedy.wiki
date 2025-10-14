@@ -15,6 +15,7 @@
 OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg来下载安装Qt5的静态库
 
 ## 1. 安装依赖库
+我们使用vcpkg来安装Qt5的静态库，这样可以省去很多编译的麻烦，安装命令如下
 ``` cmd
 rem 安装32bit的qt5静态库
 vcpkg install qt5:x86-windows-static
@@ -26,6 +27,8 @@ rem 安装qt5 winextras 模块
 vcpkg install qt5-winextras:x64-windows-static
 vcpkg install qt5-winextras:x86-windows-static
 ```
+
+> 如果你在安装qt5-winextras时报错缺少MFC/ATL库，请跳转到FAQ章节，查看解决方法
 
 ## 2. 配置QtCreator构建套件
 安装好Qt5的静态库后，需要在IDE中配置，方能在编译的时候告诉编译工具使用对应的Qt5静态库版本，操作步骤如下

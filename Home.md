@@ -27,7 +27,7 @@ Welcome to the OpenSpeedy wiki!
 
 
 # FAQ
-## 1. 为什么我的加速没生效 🔥
+## 🔥1. 为什么我的加速没生效 
 如果发现勾选了进程后，加速依然没有生效，可能原因如下
 
 ### 1️⃣ 注入器异常
@@ -60,7 +60,7 @@ Welcome to the OpenSpeedy wiki!
 如果以上步骤都检查没问题，还是无法加速，说明游戏有反作弊机制，阻止了OpenSpeedy注入，目前无解请寻找其他变速器
 
 
-## 2. 杀毒软件报毒 ⚠️
+## ⚠️2. 杀毒软件报毒 
 目前OpenSpeedy暂时没有数字签名，同时由于使用到了CreateRemoteThread + LoadLibrary函数，这些函数在很多木马程序中经常使用，所以很容易被误报识别成病毒。将OpenSpeedy.exe bridge32.exe bridge64.exe加入杀毒软件白名单就行，不过请注意确保自己是从官方渠道获取的OpenSpeedy
 
 <img width="50%" src="https://github.com/user-attachments/assets/3fc5f3db-0cb3-4cca-aa51-4fe13629d28a">
@@ -68,7 +68,7 @@ Welcome to the OpenSpeedy wiki!
 
 > 好消息：近日已经开始申请signpath的开源签名资格了，如果审批通过，后续误报情况应该会大量减少
 
-## 3. 不支持的游戏名单 ☹️
+## ☹️3. 不支持的游戏名单 
 
 ### 1️⃣在线软件 & 在线游戏
 - xx网盘

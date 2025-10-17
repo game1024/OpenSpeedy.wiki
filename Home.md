@@ -54,9 +54,10 @@ Welcome to the OpenSpeedy wiki!
 
 <img width="20%" src="https://github.com/user-attachments/assets/db054ff2-89a6-48bc-b9e4-1bbf9bcf7a77">
 
+### 4️⃣ 尝试将OpenSpeedy放在没有中文的路径
+部分软件会对宽字符版本的注入函数做防御，OpenSpeedy在注入失败后会尝试使用ASCII版本的注入函数，如果此时OpenSpeedy放在包含中文的路径下时，注入就会失败
 
-
-### 4️⃣ 游戏本身有反作弊机制
+### 5️⃣ 游戏本身有反作弊机制
 如果以上步骤都检查没问题，还是无法加速，说明游戏有反作弊机制，阻止了OpenSpeedy注入，目前无解请寻找其他变速器
 
 

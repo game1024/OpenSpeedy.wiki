@@ -11,7 +11,7 @@
 - Qt5 x86和x64 静态库
 - Qt5 winextras 模块
 
-# 🔨编译环境搭建
+# 🔨开发环境搭建
 OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg来下载安装Qt5的静态库
 
 ## 1. 安装依赖库

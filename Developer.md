@@ -84,10 +84,12 @@ vcpkg install qt5-winextras:x86-windows-static
 ## 编译时报错
 提示包含不能在当前代码页（936）中表示的字符，如下图，
 解决办法：需要将Windows系统设置成默认UTF-8编码的格式
+
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/519bd932-1998-49d3-a4a5-a264038d8ff6" />
 
 在设置 -> 时间和语言 -> 语言和区域 -> 相关设置 > 管理语言设置 -> 更改系统区域设置
 打开Beta版：使用Unicode UTF-8提供全球语言支持开关
+
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/48ed6393-778f-4b93-bf10-0a2e5e7f4219" />
 
 

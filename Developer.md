@@ -12,9 +12,18 @@
 - Qt5 winextras 模块
 
 # 🔨开发环境搭建
+## Qt6 IDE
+我们使用开源版的IDE就够了，直接去官网下载，正常流程安装
+下载地址：https://www.qt.io/download-open-source
+
+## MSVC 编译器
+使用VS Studio安装器安装，安装的时候在弹出的界面选择C++桌面开发选项
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/5b810378-df60-4b51-97eb-d873096fbb85" />
+
+## 安装Qt5静态依赖库
 OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg来下载安装Qt5的静态库
 
-## 1. 安装依赖库
+安装依赖库
 我们使用vcpkg来安装Qt5的静态库，这样可以省去很多编译的麻烦，
 安装vcpkg可以参考[官方文档 set-up-vcpkg章节](https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-powershell#1---set-up-vcpkg) 
 
@@ -33,7 +42,7 @@ vcpkg install qt5-winextras:x86-windows-static
 
 > 如果你在安装qt5-winextras时报错缺少MFC/ATL库，请跳转到FAQ章节，查看解决方法
 
-## 2. 配置QtCreator构建套件
+## 配置QtCreator构建套件
 安装好Qt5的静态库后，需要在IDE中配置，方能在编译的时候告诉编译工具使用对应的Qt5静态库版本，操作步骤如下
 
 1. 添加Qt版本

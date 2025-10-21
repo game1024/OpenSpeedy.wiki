@@ -54,6 +54,12 @@ vcpkg install qt5-winextras:x86-windows-static
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/d3dc30b0-7ce4-4961-b0b4-98046c126353" />
 
+3. 打开项目的CMakeLists.txt文件，选择刚刚创建好的构建套件
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/18cff8a9-7d6f-4bde-aa63-b892ffa55c5e" />
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/90d72b57-542f-4413-aec2-b7b35f446ed2" />
+
+
 # 🔍FAQ
 - 安装qt5-winextras库的时候报错
 如下图，原因是因为没有安装MFC和ATL库

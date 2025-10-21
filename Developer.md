@@ -46,14 +46,12 @@ vcpkg install qt5-winextras:x86-windows-static
 安装好Qt5的静态库后，需要在IDE中配置，方能在编译的时候告诉编译工具使用对应的Qt5静态库版本，操作步骤如下
 
 1. 添加Qt版本
-<img width="60%" src="https://github.com/user-attachments/assets/b7950c95-4e29-4898-8698-bfa9fda60f8a">
-
 选择安装好的Qt5静态库的qmake：x86的Qt5静态库 & x64的Qt5静态库
+<img width="60%" src="https://github.com/user-attachments/assets/b7950c95-4e29-4898-8698-bfa9fda60f8a">
 
 <img width="60%" src="https://github.com/user-attachments/assets/e1717f1c-a366-4e9a-9038-7c1016f1ca6f">
 
 <img width="60%" src="https://github.com/user-attachments/assets/e3d98b24-865a-4f39-a114-32dfacbb3349">
-
 
 2. 设置构建套件
 
@@ -65,6 +63,7 @@ vcpkg install qt5-winextras:x86-windows-static
 
 ## 编译项目
 打开项目的CMakeLists.txt文件，选择刚刚创建好的构建套件
+
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/18cff8a9-7d6f-4bde-aa63-b892ffa55c5e" />
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/90d72b57-542f-4413-aec2-b7b35f446ed2" />
@@ -73,16 +72,18 @@ vcpkg install qt5-winextras:x86-windows-static
 # 🔍FAQ
 ## 安装qt5-winextras库的时候报错
 如下图，原因是因为没有安装MFC和ATL库
+解决方法：通过Visual Studio安装器安装MFC和ATL即可, 打开VS安装器，点击修改，弹出安装界面，勾选适用于最新xxx的MFC、ATL
+
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />
 
-解决方法：通过Visual Studio安装器安装MFC和ATL即可, 打开VS安装器，点击修改，弹出安装界面，勾选适用于最新xxx的MFC、ATL
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/d186a1e0-6151-4856-9d06-c961b96a986a" />
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
 
 ## 编译时报错
-提示包含不能在当前代码页（936）中表示的字符，如下图，原因是需要将Windows系统设置成默认UTF-8编码的格式
+提示包含不能在当前代码页（936）中表示的字符，如下图，
+解决办法：需要将Windows系统设置成默认UTF-8编码的格式
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/519bd932-1998-49d3-a4a5-a264038d8ff6" />
 
 在设置 -> 时间和语言 -> 语言和区域 -> 相关设置 > 管理语言设置 -> 更改系统区域设置

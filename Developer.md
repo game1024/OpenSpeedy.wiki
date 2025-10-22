@@ -72,7 +72,7 @@ vcpkg install qt5-winextras:x86-windows-static
 
 
 # 🔍FAQ
-## 安装qt5-winextras库的时候报错
+## 安装qt5-winextras库报错
 如下图，原因是因为没有安装MFC和ATL库
 解决方法：通过Visual Studio安装器安装MFC和ATL即可, 打开VS安装器，点击修改，弹出安装界面，勾选适用于最新xxx的MFC、ATL
 
@@ -83,7 +83,7 @@ vcpkg install qt5-winextras:x86-windows-static
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
 
-## 编译时报错
+## 编译前代码页（936）报错
 提示包含不能在当前代码页（936）中表示的字符，如下图，
 解决办法：需要将Windows系统设置成默认UTF-8编码的格式
 

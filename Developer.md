@@ -20,6 +20,8 @@
 ## MSVC 编译器
 使用VS Studio安装器安装，安装的时候在弹出的界面选择C++桌面开发选项
 
+下载地址：https://visualstudio.microsoft.com
+
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/5b810378-df60-4b51-97eb-d873096fbb85" />
 
 ## 安装Qt5静态依赖库

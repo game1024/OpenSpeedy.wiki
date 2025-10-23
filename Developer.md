@@ -25,10 +25,8 @@
 <img width="40%" alt="image" src="https://github.com/user-attachments/assets/5b810378-df60-4b51-97eb-d873096fbb85" />
 
 ## 安装Qt5静态依赖库
-OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg来下载安装Qt5的静态库
+OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg安装Qt5的静态库，可以省去很多编译的麻烦
 
-安装依赖库
-使用vcpkg安装Qt5的静态库，可以省去很多编译的麻烦，
 安装vcpkg可以参考[官方文档 set-up-vcpkg章节](https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-powershell#1---set-up-vcpkg) 
 
 vcpkg安装成功后，执行一下命令安装依赖库

@@ -22,7 +22,7 @@
 
 下载地址：https://visualstudio.microsoft.com
 
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/5b810378-df60-4b51-97eb-d873096fbb85" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/5b810378-df60-4b51-97eb-d873096fbb85" />
 
 ## 安装Qt5静态依赖库
 OpenSpeedy 依赖Qt5静态库编译，推荐使用vcpkg安装Qt5的静态库，可以省去很多编译的麻烦
@@ -91,9 +91,9 @@ vcpkg install qt5-winextras:x86-windows-static
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />
 
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/d186a1e0-6151-4856-9d06-c961b96a986a" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d186a1e0-6151-4856-9d06-c961b96a986a" />
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
 
 ## 编译前代码页（936）报错
 提示包含不能在当前代码页（936）中表示的字符，如下图

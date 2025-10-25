@@ -74,12 +74,12 @@ vcpkg install qt5-winextras:x86-windows-static
 
 ## 项目架构
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/5baea416-9130-4fcd-805a-b4dc77fff9d2" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/5baea416-9130-4fcd-805a-b4dc77fff9d2" />
 
 ## 技术原理
 时间函数篡改主要是通过inline hook + Trampoline跳板技术实现，原理图如下
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/30abc2b8-76b9-4a6b-a5fa-8309d859fb92" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/30abc2b8-76b9-4a6b-a5fa-8309d859fb92" />
 
 
 # 🔍FAQ
@@ -88,24 +88,24 @@ vcpkg install qt5-winextras:x86-windows-static
 
 解决方法：通过Visual Studio安装器安装MFC和ATL即可, 打开VS安装器，点击修改，弹出安装界面，勾选适用于最新xxx的MFC、ATL
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/fbee491e-ea84-4208-92e7-c6a3f09397aa" />
 
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/d186a1e0-6151-4856-9d06-c961b96a986a" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/d186a1e0-6151-4856-9d06-c961b96a986a" />
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/41cbbee5-5163-4a42-9822-cce5f98eb67c" />
 
 ## 编译前代码页（936）报错
 提示包含不能在当前代码页（936）中表示的字符，如下图
 
 解决办法：需要将Windows系统设置成默认UTF-8编码的格式
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/519bd932-1998-49d3-a4a5-a264038d8ff6" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/519bd932-1998-49d3-a4a5-a264038d8ff6" />
 
 在设置 -> 时间和语言 -> 语言和区域 -> 相关设置 > 管理语言设置 -> 更改系统区域设置
 打开Beta版：使用Unicode UTF-8提供全球语言支持开关
 
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/48ed6393-778f-4b93-bf10-0a2e5e7f4219" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/48ed6393-778f-4b93-bf10-0a2e5e7f4219" />
 
 
 

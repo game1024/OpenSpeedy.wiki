@@ -70,6 +70,17 @@ vcpkg install qt5-winextras:x86-windows-static
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/90d72b57-542f-4413-aec2-b7b35f446ed2" />
 
+# 项目介绍
+
+## 项目架构
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/5baea416-9130-4fcd-805a-b4dc77fff9d2" />
+
+## 技术原理
+时间函数篡改主要是通过inline hook + Trampoline跳板技术实现，原理图如下
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/30abc2b8-76b9-4a6b-a5fa-8309d859fb92" />
+
 
 # 🔍FAQ
 ## 安装qt5-winextras库报错

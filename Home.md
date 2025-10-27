@@ -1,4 +1,4 @@
-想了解如何编译项目：跳转至[开发者文档](https://github.com/game1024/OpenSpeedy/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
+想了解如何编译项目和项目技术原理：可跳转至[开发者文档](https://github.com/game1024/OpenSpeedy/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%96%87%E6%A1%A3)
 
 # 基本使用
 

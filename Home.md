@@ -1,4 +1,4 @@
-Welcome to the OpenSpeedy wiki!
+
 
 # 基本使用
 

@@ -5,25 +5,43 @@
 ## 1. 游戏加速
 找到想要加速的游戏进程，勾选加速，将滑杆拖动到自己需要的速度倍率
 
-<img width="50%" src="https://github.com/user-attachments/assets/2d1c8cf6-d6f4-420e-9800-18d3def83651">
+https://github.com/user-attachments/assets/410dd5a2-d957-4a2f-ae3b-9d3a7f1dc8ed
+
+
 
 ## 2. 进程搜索
 可以通过搜索进程名称，快速找到游戏进程
 
-<img width="50%" src="https://github.com/user-attachments/assets/d730c389-2a35-469e-9333-d3c759fc0ac2">
+<img width="50%" alt="进程搜索" src="https://github.com/user-attachments/assets/88beaff7-c134-4b8c-bcbe-070175743640" />
 
 
 ## 3. 快捷键
 目前OpenSpeedy支持设置5个常用速度档位，并且可以使用快捷键来快速切换，极大地提高了变速的灵活性
 
-<img width="20%" src="https://github.com/user-attachments/assets/3b2082ee-1d34-450e-a679-1ab7479210ba">
+<img width="50%" alt="快捷键" src="https://github.com/user-attachments/assets/8400eff7-eee4-4112-b016-82248138db44" />
+
 
 ## 4. 多语言支持
-目前支持
-- 中文（简体）
-- 中文（繁體）
-- English
-<img width="50%" src="https://github.com/user-attachments/assets/ae315111-f1d5-4be7-ad86-16601471eb1c">
+
+<img width="50%" alt="多国语言" src="https://github.com/user-attachments/assets/d1179ed2-c3e1-4880-a0c6-45e0c8ad67c0" />
+
+目前支持如下语言
+
+代码 | 语言 | 语言（本地名）
+-- | -- | --
+en-US | 英语 | English
+zh-CN | 简体中文 | 简体中文
+zh-TW | 繁体中文 | 繁體中文
+ja-JP | 日语 | 日本語
+ko-KR | 韩语 | 한국어
+de-DE | 德语 | Deutsch
+fr-FR | 法语 | Français
+ru-RU | 俄语 | Русский
+es-ES | 西班牙语 | Español
+nl-NL | 荷兰语 | Nederlands
+pt-BR | 葡萄牙语（巴西） | Português (BR)
+hi-IN | 印地语 | हिन्दी
+
 
 
 # FAQ

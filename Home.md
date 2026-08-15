@@ -53,7 +53,7 @@ hi-IN | 印地语 | हिन्दी
 2. 如果有注入器是异常退出的状态，再检查目录下bridge32.exe bridge64.exe程序是否存在（可能被杀毒软件杀掉）
 3. 如果被杀毒软件杀掉，将bridge32.exe bridge64.exe加入杀软的白名单即可
 
-<img width="50%" src="https://github.com/user-attachments/assets/0f141567-82b0-47f2-a090-92c3bda0f10a">
+<img width="70%" alt="注入器状态" src="https://github.com/user-attachments/assets/ca87d364-e906-4609-8171-875952630d76" />
 
 ### 2️⃣ 关闭垂直同步
 1. 检查游戏是不是有垂直同步设置，如果有请关闭掉，该设置会锁定帧率影响变速
